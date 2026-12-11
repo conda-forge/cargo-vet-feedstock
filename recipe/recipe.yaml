@@ -1,5 +1,5 @@
 context:
-  version: "0.10.4"
+  version: "0.10.5"
 
 package:
   name: cargo-vet
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/mozilla/cargo-vet/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 624be286bd280c419bb4f84f1d5c06a2d375f7064fa0a963274a39b29e22c696
+  sha256: 0e2a6139af9f2e5e5274933f4c09b28a12666c462f422c0d18970c224732ee26
 
 build:
   number: 0
